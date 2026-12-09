@@ -582,10 +582,10 @@
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_6716/1112383959.py:3: Pandas4Warning: The inplace keyword in DataFrame.query is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_7495/1112383959.py:3: Pandas4Warning: The inplace keyword in DataFrame.query is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   data_df.query(query, inplace=True)
-/tmp/ipykernel_6716/1112383959.py:4: Pandas4Warning: The inplace keyword in DataFrame.query is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_7495/1112383959.py:4: Pandas4Warning: The inplace keyword in DataFrame.query is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   mc_df.query(query, inplace=True)
 </pre></div></div>
@@ -662,7 +662,7 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_6716/4197811884.py:1: ExperimentalFeatureWarning: The function &lt;function assert_initialized.&lt;locals&gt;.wrapper at 0x7dc6086916c0&gt; is EXPERIMENTAL, potentially unstable and likely to change in the future! Use it with caution and feedback (Gitter, Mattermost, e-mail or https://github.com/zfit/zfit/issues) is very welcome!
+/tmp/ipykernel_7495/4197811884.py:1: ExperimentalFeatureWarning: The function &lt;function assert_initialized.&lt;locals&gt;.wrapper at 0x70bfb6e51620&gt; is EXPERIMENTAL, potentially unstable and likely to change in the future! Use it with caution and feedback (Gitter, Mattermost, e-mail or https://github.com/zfit/zfit/issues) is very welcome!
   model.plot.plotpdf()
 </pre></div></div>
 </div>
@@ -870,23 +870,23 @@ sigma            0.0150308       False
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 <span class="ansi-bold">FitResult</span> of
-&lt;ExtendedUnbinnedNLL model=[&lt;zfit.&lt;class &#39;zfit.models.functor.SumPDF&#39;&gt;  params=[Composed_autoparam_1, Composed_autoparam_2]] data=[&lt;zfit.Data: Data obs=(&#39;Jpsi_M&#39;,) shape=(6171, 1)&gt;] constraints=[]&gt;
+&lt;ExtendedUnbinnedNLL model=[&lt;zfit.&lt;class &#39;zfit.models.functor.SumPDF&#39;&gt;  params=[Composed_autoparam_1, Composed_autoparam_2]] data=[&lt;zfit.Data: Data obs=(&#39;Jpsi_M&#39;,) shape=(6148, 1)&gt;] constraints=[]&gt;
 with
 &lt;Minuit Minuit, tol=0.001&gt;
 
 ╒═════════╤═════════════╤══════════════════╤═════════╤══════════════════════════════╕
 │  valid  │  converged  │  param at limit  │   edm   │   approx. fmin (full | opt.) │
 ╞═════════╪═════════════╪══════════════════╪═════════╪══════════════════════════════╡
-│  <span class="ansi-green-intense-bg">True</span>   │    True     │      False       │ 1.9e-05 │          -2343.00 |  9810.95 │
+│  <span class="ansi-green-intense-bg">True</span>   │    True     │      False       │ 1.6e-05 │         -2346.79 |  9814.646 │
 ╘═════════╧═════════════╧══════════════════╧═════════╧══════════════════════════════╛
 
 <span class="ansi-bold">Parameters
 </span>name         value  (rounded)    at limit
 ---------  ------------------  ----------
-bkg_yield             6050.35       False
-sig_yield             120.615       False
-lambda               -1.03294       False
-mu                    3.09669       False
+bkg_yield             5992.91       False
+sig_yield             154.836       False
+lambda               -1.05442       False
+mu                     3.1019       False
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -905,23 +905,23 @@ mu                    3.09669       False
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 FitResult of
-&lt;ExtendedUnbinnedNLL model=[&lt;zfit.&lt;class &#39;zfit.models.functor.SumPDF&#39;&gt;  params=[Composed_autoparam_1, Composed_autoparam_2]] data=[&lt;zfit.Data: Data obs=(&#39;Jpsi_M&#39;,) shape=(6171, 1)&gt;] constraints=[]&gt;
+&lt;ExtendedUnbinnedNLL model=[&lt;zfit.&lt;class &#39;zfit.models.functor.SumPDF&#39;&gt;  params=[Composed_autoparam_1, Composed_autoparam_2]] data=[&lt;zfit.Data: Data obs=(&#39;Jpsi_M&#39;,) shape=(6148, 1)&gt;] constraints=[]&gt;
 with
 &lt;Minuit Minuit, tol=0.001&gt;
 
 ╒═════════╤═════════════╤══════════════════╤═════════╤══════════════════════════════╕
 │  valid  │  converged  │  param at limit  │   edm   │   approx. fmin (full | opt.) │
 ╞═════════╪═════════════╪══════════════════╪═════════╪══════════════════════════════╡
-│  True   │    True     │      False       │ 1.9e-05 │          -2343.00 |  9810.95 │
+│  True   │    True     │      False       │ 1.6e-05 │         -2346.79 |  9814.646 │
 ╘═════════╧═════════════╧══════════════════╧═════════╧══════════════════════════════╛
 
 Parameters
 name         value  (rounded)        hesse               errors    at limit
 ---------  ------------------  -----------  -------------------  ----------
-bkg_yield             6050.35  +/-      81  -     81   +     82       False
-sig_yield             120.615  +/-      25  -     25   +     26       False
-lambda               -1.03294  +/-   0.064  -  0.065   +  0.064       False
-mu                    3.09669  +/-  0.0037  - 0.0037   + 0.0037       False
+bkg_yield             5992.91  +/-      81  -     80   +     81       False
+sig_yield             154.836  +/-      26  -     26   +     27       False
+lambda               -1.05442  +/-   0.065  -  0.065   +  0.065       False
+mu                     3.1019  +/-  0.0036  - 0.0036   + 0.0036       False
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -993,7 +993,7 @@ Z = \Phi^{-1}(1 - p_0).
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-(np.float64(1.6127785829045393e-07), np.float64(5.109767374079588))
+(np.float64(6.120481899074548e-11), np.float64(6.436314043952461))
 </pre></div></div>
 </div>
 <p><strong>Exercise</strong> play around! First things first: repeat the fit. The difference we will see is statistical fluctuation from the resampling of the data; we take only a fraction at random.</p>

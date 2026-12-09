@@ -566,9 +566,9 @@
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_5830/3035115202.py:1: UserWarning: The pixel maker &#39;,&#39; is not supported on scatter(); using a finite-sized square instead, which is not necessarily 1 pixel in size. Use the square marker &#39;s&#39; instead to suppress this warning.
+/tmp/ipykernel_6549/3035115202.py:1: UserWarning: The pixel maker &#39;,&#39; is not supported on scatter(); using a finite-sized square instead, which is not necessarily 1 pixel in size. Use the square marker &#39;s&#39; instead to suppress this warning.
   plt.scatter(mc_df[&#39;mup_PT&#39;], mc_df[&#39;mum_PT&#39;], s=1, marker=&#39;,&#39;, label=&#39;Signal&#39;)
-/tmp/ipykernel_5830/3035115202.py:2: UserWarning: The pixel maker &#39;,&#39; is not supported on scatter(); using a finite-sized square instead, which is not necessarily 1 pixel in size. Use the square marker &#39;s&#39; instead to suppress this warning.
+/tmp/ipykernel_6549/3035115202.py:2: UserWarning: The pixel maker &#39;,&#39; is not supported on scatter(); using a finite-sized square instead, which is not necessarily 1 pixel in size. Use the square marker &#39;s&#39; instead to suppress this warning.
   plt.scatter(bkg_df[&#39;mup_PT&#39;], bkg_df[&#39;mum_PT&#39;], s=1, marker=&#39;,&#39;, label=&#39;Background&#39;)
 </pre></div></div>
 </div>
@@ -578,7 +578,7 @@
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.legend.Legend at 0x70d85d9cbfe0&gt;
+&lt;matplotlib.legend.Legend at 0x790194cdd8b0&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -663,7 +663,7 @@ Stored &#39;training_columns&#39; (list)
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_5830/2646278291.py:2: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+/tmp/ipykernel_6549/2646278291.py:2: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
   training_data = pd.concat([bkg_df, mc_df], copy=True, ignore_index=True)
 </pre></div></div>
 </div>
@@ -2562,7 +2562,7 @@ array([0.9061883 , 0.802801  , 0.4126761 , ..., 0.37715757, 0.22649612,
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.legend.Legend at 0x70d85c4cc800&gt;
+&lt;matplotlib.legend.Legend at 0x790194997920&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -2716,7 +2716,7 @@ the peak.</p>
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_5830/4020814425.py:3: RuntimeWarning: invalid value encountered in divide
+/tmp/ipykernel_6549/4020814425.py:3: RuntimeWarning: invalid value encountered in divide
   metric = S/np.sqrt(S+B)
 </pre></div></div>
 </div>
@@ -2802,7 +2802,7 @@ The optimal cut value is inf with and S/sqrt(S+B) of nan
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.legend.Legend at 0x70d85c62b710&gt;
+&lt;matplotlib.legend.Legend at 0x790186a01fd0&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -2938,36 +2938,36 @@ Data successfully loaded
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-/tmp/ipykernel_5830/3632113857.py:10: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:10: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;Jpsi_eta = arctanh(Jpsi_PZ/Jpsi_P)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:11: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:11: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;mup_P = sqrt(mum_PX**2 + mum_PY**2 + mum_PZ**2)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:12: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:12: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;mum_P = sqrt(mum_PX**2 + mum_PY**2 + mum_PZ**2)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:10: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:10: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;Jpsi_eta = arctanh(Jpsi_PZ/Jpsi_P)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:11: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:11: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;mup_P = sqrt(mum_PX**2 + mum_PY**2 + mum_PZ**2)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:12: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:12: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;mum_P = sqrt(mum_PX**2 + mum_PY**2 + mum_PZ**2)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:10: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:10: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;Jpsi_eta = arctanh(Jpsi_PZ/Jpsi_P)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:11: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:11: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;mup_P = sqrt(mum_PX**2 + mum_PY**2 + mum_PZ**2)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:12: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
+/tmp/ipykernel_6549/3632113857.py:12: Pandas4Warning: The inplace keyword in DataFrame.eval is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.eval(&#39;mum_P = sqrt(mum_PX**2 + mum_PY**2 + mum_PZ**2)&#39;, inplace=True)
-/tmp/ipykernel_5830/3632113857.py:22: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
+/tmp/ipykernel_6549/3632113857.py:22: Pandas4Warning: The copy keyword is deprecated and will be removed in a future version. Copy-on-Write is active in pandas since 3.0 which utilizes a lazy copy mechanism that defers copies until necessary. Use .copy() to make an eager copy if necessary.
   training_data = pd.concat([bkg_df, mc_df], copy=True, ignore_index=True)
-/tmp/ipykernel_5830/4278176416.py:9: RuntimeWarning: invalid value encountered in divide
+/tmp/ipykernel_6549/4278176416.py:9: RuntimeWarning: invalid value encountered in divide
   metric = S/np.sqrt(S+B)
 </pre></div></div>
 </div>

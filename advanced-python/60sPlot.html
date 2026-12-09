@@ -572,7 +572,7 @@
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.legend.Legend at 0x708ae6a24fe0&gt;
+&lt;matplotlib.legend.Legend at 0x781577266870&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -833,10 +833,10 @@
 <div class="highlight"><pre>
 name         value  (rounded)    at limit
 ---------  ------------------  ----------
-bkg_yield              118079       False
-sig_yield             19922.4       False
-lambda             -0.0020207       False
-mu                    5279.39       False
+bkg_yield              118274       False
+sig_yield             20023.6       False
+lambda            -0.00200817       False
+mu                    5279.07       False
 </pre></div></div>
 </div>
 <div class="nbinput nblast docutils container">
@@ -926,9 +926,9 @@ V_{nj}^{-1} = \sum_{e=1}^{N} \frac{f_n(x_e) f_j(x_e)}{(\sum_{k=1}^{N_S} N_{k}f_k
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-{&lt;zfit.Parameter &#39;bkg_yield&#39; floating=True value=1.181e+05&gt;: array([-0.0322109 ,  0.24097002,  0.22494413, ...,  1.12206666,
-        1.12206666,  1.12206666], shape=(138001,)), &lt;zfit.Parameter &#39;sig_yield&#39; floating=True value=1.992e+04&gt;: array([ 1.03220863,  0.7590294 ,  0.77505519, ..., -0.1220618 ,
-       -0.1220618 , -0.1220618 ], shape=(138001,))}
+{&lt;zfit.Parameter &#39;bkg_yield&#39; floating=True value=1.183e+05&gt;: array([-0.19553414, -0.18050908, -0.19333009, ...,  0.6582639 ,
+       -0.17846484,  1.12215552], shape=(138297,)), &lt;zfit.Parameter &#39;sig_yield&#39; floating=True value=2.002e+04&gt;: array([ 1.1955319 ,  1.18050695,  1.19332787, ...,  0.34174052,
+        1.17846273, -0.12214749], shape=(138297,))}
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -945,8 +945,8 @@ V_{nj}^{-1} = \sum_{e=1}^{N} \frac{f_n(x_e) f_j(x_e)}{(\sum_{k=1}^{N_S} N_{k}f_k
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-Sum of signal sWeights:  19922.444358793888
-Sum of background sWeights:  118078.99906123882
+Sum of signal sWeights:  20023.642088830475
+Sum of background sWeights:  118274.18063486728
 </pre></div></div>
 </div>
 <p>Now we can apply the signal <strong>sWeights</strong> on the lifetime distribution and retrieve its signal components.</p>
@@ -995,7 +995,7 @@ Sum of background sWeights:  118078.99906123882
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-Correlation between m and t: 0.03336681611491653
+Correlation between m and t: 0.024842178767477786
 </pre></div></div>
 </div>
 <p>Let’s apply to signal <strong>sWeights</strong> on the mass distribution to see how bad the results of <strong>sPlot</strong> is when applied on a variable that is correlated with the discrimant variable.</p>
@@ -1131,7 +1131,7 @@ Text(0.5, 0, &#39;p&#39;)
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-&lt;matplotlib.legend.Legend at 0x708adee25400&gt;
+&lt;matplotlib.legend.Legend at 0x78156e255280&gt;
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -1175,7 +1175,7 @@ Text(0.5, 0, &#39;p&#39;)
 <div class="output_area docutils container">
 <div class="highlight"><pre>
 ((0.0, 10.0),
- &lt;matplotlib.legend.Legend at 0x708ae40bab40&gt;,
+ &lt;matplotlib.legend.Legend at 0x78156e51f470&gt;,
  Text(0.5, 0, &#39;mass&#39;))
 </pre></div></div>
 </div>
@@ -1267,7 +1267,7 @@ Text(0.5, 0, &#39;p&#39;)
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-np.float64(-0.3421539503764071)
+np.float64(-0.3289331268864331)
 </pre></div></div>
 </div>
 <p>But within each class there is no correlation, so the requirement is satisfied:</p>
@@ -1285,8 +1285,8 @@ np.float64(-0.3421539503764071)
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
--0.00475540540188381
--0.0013129004943395785
+0.005865376005420453
+0.01637526057243485
 </pre></div></div>
 </div>
 <p>as a demonstration why this is important let’s use sweights to reconstruct mass (obviously mass is correlated with mass):</p>
